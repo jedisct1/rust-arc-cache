@@ -8,6 +8,7 @@ repository = "https://github.com/jedisct1/rust-arc-cache"
 version = "0.2.7"
 categories = ["algorithms", "caching", "memory-management"]
 edition = "2018"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
 xlru-cache = "0.1"
